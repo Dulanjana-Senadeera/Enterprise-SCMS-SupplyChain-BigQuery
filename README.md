@@ -46,8 +46,6 @@ An end-to-end cloud supply chain and logistics analytics pipeline built with **V
 * **Cost & Delivery Governance:** Monitor high-spend countries, Incoterms (`EXW`, `DDP`, `CIF`, `FCA`), and `On Time` vs. `Delay` delivery performance alongside automated cost threshold alerts.
 ```[cite: 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
 
-මෙම project එකත් GitHub වෙත upload කර `README.md` සකස් කළ පසු, අපි **GitHub Profile `README.md` එක** සැකසීමට යමුද?<img width="959" height="539" alt="Raw_Data" src="https://github.com/user-attachments/assets/e77df9c6-48f6-4f64-88cc-2efdadd9a521" />
-<img width="959" height="539" alt="VS_Code" src="https://github.com/user-attachments/assets/4ed90ad9-f071-407c-8749-b347e22a76a9" />
-<img width="959" height="539" alt="BigQuery" src="https://github.com/user-attachments/assets/7fe13d5c-27d0-4c7f-8519-da2b6b318f68" />
-<img width="959" height="539" alt="Dashboard" src="https://github.com/user-attachments/assets/660b763f-5bfe-4c6e-a903-e1b6bdb2b5d6" />
-<img width="959" height="539" alt="Data_Modeling" src="https://github.com/user-attachments/assets/8585edc3-5d85-412e-b342-a9c237cada52" />
+මෙම project එකත් GitHub වෙත upload කර `README.md` සකස් කළ පසු, අපි **GitHub Profile `README.md` එක** සැකසීමට යමුද?
+
+
